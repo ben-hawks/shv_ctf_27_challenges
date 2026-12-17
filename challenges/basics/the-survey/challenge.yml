@@ -1,8 +1,8 @@
 id: basics/the-survey
-title: "The Tiny Titan survey"
+title: "The Bramble survey"
 track: basics
 difficulty: 4
-points: 300
+points: 400
 tags: [capstone, job-array, dependency, mpi, srun, multi-node]
 estimated_minutes: 25
 flag:

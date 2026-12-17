@@ -2,7 +2,7 @@ id: basics/many-hands
 title: "Many hands"
 track: basics
 difficulty: 3
-points: 200
+points: 300
 tags: [job-array, sbatch, throttle, SLURM_ARRAY_TASK_ID]
 estimated_minutes: 15
 flag:

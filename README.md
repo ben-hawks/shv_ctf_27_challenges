@@ -2,7 +2,7 @@
 
 The public half of a capture-the-flag competition that runs on a
 [PiHPC](https://github.com/ben-hawks/PiHPC) Raspberry Pi cluster, a small cluster built to look
-and feel like NERSC's Perlmutter. You play as an ordinary cluster user: SSH, Slurm, modules and
+and feel like a production HPC centre. You play as an ordinary cluster user: SSH, Slurm, modules and
 the file systems. No hacking of the cluster is needed, or allowed.
 
 ## Tracks

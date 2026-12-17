@@ -2,7 +2,7 @@ id: secure-user/git-archaeology
 title: "Git archaeology"
 track: secure-user
 difficulty: 4
-points: 300
+points: 400
 tags: [git, history, find-it]
 estimated_minutes: 20
 flag:

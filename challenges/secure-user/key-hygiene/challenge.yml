@@ -2,7 +2,7 @@ id: secure-user/key-hygiene
 title: "Key hygiene"
 track: secure-user
 difficulty: 2
-points: 100
+points: 200
 tags: [ssh, keys, permissions, fix-it]
 estimated_minutes: 10
 flag:

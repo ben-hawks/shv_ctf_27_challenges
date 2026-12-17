@@ -2,7 +2,7 @@ id: secure-user/open-house
 title: "Open house"
 track: secure-user
 difficulty: 2
-points: 100
+points: 200
 tags: [permissions, home, credentials, find-it]
 estimated_minutes: 10
 flag:

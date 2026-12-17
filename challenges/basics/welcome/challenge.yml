@@ -2,7 +2,7 @@ id: basics/welcome
 title: "Welcome aboard"
 track: basics
 difficulty: 1
-points: 50
+points: 100
 tags: [ctf, scratch, files, ls]
 estimated_minutes: 5
 flag:

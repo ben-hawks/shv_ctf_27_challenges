@@ -2,7 +2,7 @@ id: secure-user/git-scrub
 title: "Scrub the history"
 track: secure-user
 difficulty: 5
-points: 400
+points: 500
 tags: [git, history, secrets, fix-it]
 estimated_minutes: 30
 flag:

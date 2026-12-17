@@ -2,7 +2,7 @@ id: secure-user/submit-line
 title: "What sbatch remembers"
 track: secure-user
 difficulty: 3
-points: 200
+points: 300
 tags: [slurm, sacct, environment, find-it]
 estimated_minutes: 15
 flag:

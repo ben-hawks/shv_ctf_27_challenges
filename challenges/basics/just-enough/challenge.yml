@@ -2,7 +2,7 @@ id: basics/just-enough
 title: "Just enough"
 track: basics
 difficulty: 3
-points: 200
+points: 300
 tags: [sbatch, resources, ntasks, cpus-per-task, mem, time, shared-qos]
 estimated_minutes: 15
 flag:

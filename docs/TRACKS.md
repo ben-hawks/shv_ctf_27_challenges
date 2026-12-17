@@ -3,7 +3,7 @@
 ## basics
 
 *Cluster 101.* For students and first-time HPC users: how to use Slurm and an HPC cluster.
-A light story runs through it: you have joined the Tiny Titan lab and inherited the account
+A light story runs through it: you have joined the Bramble lab and inherited the account
 notes, scripts and pipelines of Sam, a student who just left. A beginner can follow the
 challenges in order in about two hours; the last one is a capstone that ties the others
 together.
@@ -27,7 +27,7 @@ few minutes.
 | `many-hands` | Many hands | 3 | job arrays, `$SLURM_ARRAY_TASK_ID`, throttling with `%` |
 | `first-things-first` | First things first | 3 | dependencies (`afterok`), `sbatch --parsable` |
 | `two-pis` | Two Pis are better than one | 3 | building and running MPI on 2 nodes with `srun` |
-| `the-survey` | The Tiny Titan survey | 4 | capstone: array, dependency on an array, 2-node parallel job |
+| `the-survey` | The Bramble survey | 4 | capstone: array, dependency on an array, 2-node parallel job |
 
 Background reading: the PiHPC user guide (sections 5 to 8) and the quick-start card.
 

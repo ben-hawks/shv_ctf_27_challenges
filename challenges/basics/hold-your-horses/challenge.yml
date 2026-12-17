@@ -2,7 +2,7 @@ id: basics/hold-your-horses
 title: "Hold your horses"
 track: basics
 difficulty: 2
-points: 150
+points: 200
 tags: [scancel, scontrol, hold, release, squeue]
 estimated_minutes: 10
 flag:

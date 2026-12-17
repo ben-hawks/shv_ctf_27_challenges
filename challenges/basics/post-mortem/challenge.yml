@@ -2,7 +2,7 @@ id: basics/post-mortem
 title: "Post-mortem"
 track: basics
 difficulty: 2
-points: 150
+points: 200
 tags: [sacct, exit-codes, job-steps, srun]
 estimated_minutes: 10
 flag:

@@ -2,7 +2,7 @@ id: basics/use-it-or-lose-it
 title: "Use it or lose it"
 track: basics
 difficulty: 2
-points: 150
+points: 200
 tags: [scratch, purge, filesystems, ls, stat, find]
 estimated_minutes: 15
 flag:

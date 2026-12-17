@@ -1,4 +1,4 @@
-# The Tiny Titan survey
+# The Bramble survey
 
 Sam's last request before leaving: rerun the lab's sky survey, start to finish, without
 babysitting it. This time there's no script to fix: you write the jobs.

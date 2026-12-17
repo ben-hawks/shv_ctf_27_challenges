@@ -1,7 +1,7 @@
 # Playing the PiHPC CTF
 
-You play as an ordinary user of a small Raspberry Pi cluster that works like NERSC's
-Perlmutter: SSH, Slurm, modules and the usual file systems. Every challenge is solved with the
+You play as an ordinary user of a small Raspberry Pi cluster that works like a production
+HPC system: SSH, Slurm, modules and the usual file systems. Every challenge is solved with the
 access you already have. Nothing needs (or rewards) attacking the cluster.
 
 ## Connecting

@@ -2,7 +2,7 @@ id: basics/hands-on
 title: "Hands on the node"
 track: basics
 difficulty: 2
-points: 150
+points: 200
 tags: [salloc, srun, interactive, qos]
 estimated_minutes: 10
 flag:

@@ -2,7 +2,7 @@ id: secure-user/project-perms
 title: "Sharing with your project"
 track: secure-user
 difficulty: 3
-points: 200
+points: 300
 tags: [permissions, cfs, setgid, umask, fix-it]
 estimated_minutes: 20
 flag:

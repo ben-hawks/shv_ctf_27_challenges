@@ -2,7 +2,7 @@ id: secure-user/known-names
 title: "Well-known names"
 track: secure-user
 difficulty: 4
-points: 300
+points: 400
 tags: [permissions, dotfiles, credentials, find-it]
 estimated_minutes: 20
 flag:

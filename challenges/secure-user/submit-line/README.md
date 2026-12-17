@@ -8,7 +8,7 @@ in the queue.
 
     ctf check secure-user/submit-line <api-key>
 
-**Why it matters.** Like NERSC, PiHPC shows every user's jobs in `squeue` and `scontrol`,
+**Why it matters.** Like most HPC centres, PiHPC shows every user's jobs in `squeue` and `scontrol`,
 and Slurm accounting keeps more than you might think. Look at what each tool tells you about
 someone else's job, then think about which parts of *your* `sbatch` command line you would
 want others to read. (`ps` on the login nodes only shows your own processes, which is why

@@ -1,8 +1,8 @@
 # Welcome aboard
 
-You have just joined the **Tiny Titan lab** as a summer student. Your predecessor, Sam, left
-for a postdoc in a hurry and handed you their projects on PiHPC. Sam promised to leave you a
-welcome note.
+You have just joined the **Bramble lab** (a "bramble" is what Pi fans call a cluster of
+Raspberry Pis) as a summer student. Your predecessor, Sam, left for a postdoc in a hurry and
+handed you their projects on PiHPC. Sam promised to leave you a welcome note.
 
 **What you learn:** how this CTF works, and where your two personal directories are.
 

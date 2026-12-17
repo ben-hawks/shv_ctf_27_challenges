@@ -2,7 +2,7 @@ id: secure-user/follow-the-workdir
 title: "Follow the WorkDir"
 track: secure-user
 difficulty: 4
-points: 300
+points: 400
 tags: [slurm, scontrol, permissions, find-it]
 estimated_minutes: 20
 flag:
