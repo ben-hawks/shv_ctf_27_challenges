@@ -26,5 +26,9 @@ Fix `publish.sh` (and the published copy) so the next publish is right too. Then
 
     ctf check userside/cfs-umask
 
+Your project's directory has no sticky bit, as on most clusters: every member can create,
+rename and delete names in it, yours included. If `ctf-<you>` turns out to belong to someone
+else, `ctf reset userside/cfs-umask` clears it.
+
 You can't log in as a collaborator, so reason it through: `ls -l`, `ls -ld`, `stat`, `id`,
 `umask`, and `man cp` (look at `-p`).

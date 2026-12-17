@@ -1,8 +1,8 @@
 id: secure-user/deploy-key
 title: "Deploy key"
 track: secure-user
-difficulty: 3
-points: 300
+difficulty: 2
+points: 200
 tags: [ssh, keys, find-it]
 estimated_minutes: 15
 flag:

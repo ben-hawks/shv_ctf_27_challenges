@@ -1,8 +1,8 @@
 id: secure-user/history-lesson
 title: "History lesson"
 track: secure-user
-difficulty: 2
-points: 200
+difficulty: 1
+points: 100
 tags: [shell-history, passwords, find-it]
 estimated_minutes: 10
 flag:

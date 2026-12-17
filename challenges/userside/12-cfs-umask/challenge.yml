@@ -9,5 +9,5 @@ flag:
   type: verified
 hints: 3
 requires: []
-setup_root_reason: null
+setup_root_reason: "removes a ctf-<player> directory another player created first in a shared project directory"
 resources: {max_nodes: 0, max_minutes: 0, disk_mb: 1}

@@ -2,7 +2,8 @@
 
 Within each track the challenges are numbered in the suggested order: the same numbers
 appear in `ctf list` and in the folder names under `challenges/<track>/`. You can play them
-in any order unless one is locked.
+in any order unless one is locked. The tables name each challenge's topic only; the hints
+(`ctf hint`) say more.
 
 ## basics
 
@@ -17,7 +18,7 @@ accounting for *your* job (nodes, QOS, constraint, steps, exit codes, timing) an
 the job wrote, and tells you what is still missing. Nothing needs more than 2 nodes for a
 few minutes.
 
-| # | Challenge | Title | Difficulty | You learn |
+| # | Challenge | Title | Difficulty | Topic |
 |---|---|---|---|---|
 | 01 | `welcome` | Welcome aboard | 1 | the `ctf` command, `$HOME` vs `$SCRATCH`, hidden files |
 | 02 | `lay-of-the-land` | Lay of the land | 1 | `sinfo`, `scontrol show node`, `sacctmgr show qos`, `pihpc-projects` |
@@ -25,7 +26,7 @@ few minutes.
 | 04 | `post-mortem` | Post-mortem | 2 | job steps, states and exit codes with `sacct` |
 | 05 | `hands-on` | Hands on the node | 2 | `salloc`, `srun`, the `interactive` QOS, giving nodes back |
 | 06 | `version-matters` | Version matters | 2 | modules: `module use/avail/load`, versions, modules in jobs |
-| 07 | `use-it-or-lose-it` | Use it or lose it | 2 | `$HOME`/`$SCRATCH`/`$CFS`, the scratch purge, access vs modify times |
+| 07 | `use-it-or-lose-it` | Use it or lose it | 2 | `$HOME`/`$SCRATCH`/`$CFS` and the scratch purge |
 | 08 | `hold-your-horses` | Hold your horses | 2 | holding, releasing and cancelling jobs, pending reasons |
 | 09 | `just-enough` | Just enough | 3 | `-n`, `-c`, `--mem`, `-t`, the `shared` QOS |
 | 10 | `many-hands` | Many hands | 3 | job arrays, `$SLURM_ARRAY_TASK_ID`, throttling with `%` |
@@ -48,21 +49,21 @@ Checks are `ctf check userside/<slug>`: the CTF reads Slurm's accounting for you
 produced, and explains what is still wrong. Every run uses at most one node for a couple
 of minutes, mostly in `-q shared`.
 
-| # | Challenge | Title | Difficulty | You learn |
+| # | Challenge | Title | Difficulty | Topic |
 |---|---|---|---|---|
-| 01 | `chatty-bashrc` | Is your shell clean? | 2 | `.bashrc` output breaks scp/rsync/`ssh host cmd`; interactive guards |
-| 02 | `ignored-directives` | Directions not followed | 2 | `#SBATCH` placement and spelling, Windows line endings |
-| 03 | `never-starts` | Waiting for Godot | 2 | pending reasons, dependencies that can never be satisfied, QOS limits |
-| 04 | `doppelganger` | Doppelgängers | 3 | `PATH` and `sys.path` shadowing (`type -a`, `__file__`) |
-| 05 | `user-site` | Somebody else's numpy | 3 | stale user-site packages, `PYTHONPATH`, venvs with system packages |
-| 06 | `out-of-memory` | Killed | 3 | OOM kills in `sacct`, right-sizing `--mem` in `shared` |
-| 07 | `array-clobber` | Last writer wins | 3 | per-task file names in job arrays, depending on a whole array |
-| 08 | `home-litter` | Ten thousand small files | 3 | `$HOME` vs `$SCRATCH` for job I/O, file-count quotas, bundling output |
-| 09 | `mpi-mismatch` | Slurm has no PMI support? | 4 | building and launching with the same MPI; Lmod family swaps |
-| 10 | `oversubscribed` | Sixteen threads on four cores | 4 | tasks × threads vs cores, `srun` and `--cpus-per-task`, binding |
-| 11 | `export-none` | Nothing survives srun | 4 | `--export=NONE`, `SLURM_EXPORT_ENV` and the environment of job steps |
-| 12 | `cfs-umask` | Share and share alike | 4 | `umask`, `cp -p`, groups and setgid when publishing to `$CFS` |
-| 13 | `last-words` | Last words | 5 | `--signal=B:`, bash traps and `wait`, checkpointing before the time limit |
+| 01 | `chatty-bashrc` | Is your shell clean? | 2 | shell start-up files and what non-interactive shells read |
+| 02 | `ignored-directives` | Directions not followed | 2 | how `sbatch` reads a job script |
+| 03 | `never-starts` | Waiting for Godot | 2 | why a job stays pending |
+| 04 | `doppelganger` | Doppelgängers | 3 | which program or module actually runs |
+| 05 | `user-site` | Somebody else's numpy | 3 | where Python finds its packages |
+| 06 | `out-of-memory` | Killed | 3 | memory limits and what `sacct` says about them |
+| 07 | `array-clobber` | Last writer wins | 3 | job arrays and the files their tasks write |
+| 08 | `home-litter` | Ten thousand small files | 3 | where a job's I/O belongs |
+| 09 | `mpi-mismatch` | Slurm has no PMI support? | 4 | building and launching MPI programs |
+| 10 | `oversubscribed` | Sixteen threads on four cores | 4 | matching tasks and threads to cores |
+| 11 | `export-none` | Nothing survives srun | 4 | how job steps get their environment |
+| 12 | `cfs-umask` | Share and share alike | 4 | file permissions when sharing with a project |
+| 13 | `last-words` | Last words | 5 | ending a job cleanly at its time limit |
 
 Background reading: the PiHPC user guide (sections 5 and 6), `module help <name>`, and
 `man sbatch` / `man srun`.
@@ -84,15 +85,15 @@ Two kinds of challenge, usually in pairs:
 
 | # | Challenge | Kind | Difficulty |
 |---|---|---|---|
-| 01 | `open-house`: Open house | find | 2 |
-| 02 | `history-lesson`: History lesson | find | 2 |
-| 03 | `key-hygiene`: Key hygiene | fix | 2 |
-| 04 | `deploy-key`: Deploy key | find | 3 |
+| 01 | `open-house`: Open house | find | 1 |
+| 02 | `history-lesson`: History lesson | find | 1 |
+| 03 | `deploy-key`: Deploy key | find | 2 |
+| 04 | `key-hygiene`: Key hygiene | fix | 2 |
 | 05 | `submit-line`: What sbatch remembers | find | 3 |
 | 06 | `notebook-leak`: Notebook leak | find | 3 |
-| 07 | `token-in-script`: Token in the script | fix | 3 |
-| 08 | `project-perms`: Sharing with your project | fix | 3 |
-| 09 | `follow-the-workdir`: Follow the WorkDir | find | 4 |
+| 07 | `project-perms`: Sharing with your project | fix | 3 |
+| 08 | `follow-the-workdir`: Follow the WorkDir | find | 4 |
+| 09 | `token-in-script`: Token in the script | fix | 3 |
 | 10 | `known-names`: Well-known names | find | 4 |
 | 11 | `git-archaeology`: Git archaeology | find | 4 |
 | 12 | `git-scrub`: Scrub the history | fix | 5 |
@@ -100,7 +101,7 @@ Two kinds of challenge, usually in pairs:
 **Rules of engagement (strict).** In scope: files and jobs of accounts named `npc_*`, which
 were left readable on purpose, and your own account. You only *read* NPC data; you cannot
 and need not log in as an NPC, and you must not use anything you find (keys, tokens,
-passwords) against any system. Out of scope: other players and their files, the cluster
+passwords) against any system. Every secret in this track is a fake made for the event. Out of scope: other players and their files, the cluster
 itself (Slurm, munge, LDAP/SSSD, NFS, the portal, sshproxy), and the CTF infrastructure.
 Finding a weakness there is not part of the game: tell the staff instead.
 

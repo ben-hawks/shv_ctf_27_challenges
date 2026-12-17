@@ -16,4 +16,6 @@ secret in a file: in your run directory, in copies you share, and in the cluster
 **Scope.** Only accounts named `npc_*` are part of this track. Their owners are
 fictional and left these files readable on purpose. Read only: you cannot (and need not) log
 in as an NPC or change their files. Other players, the cluster's services (Slurm, munge, LDAP,
-the portal) and the CTF itself are out of scope: don't probe them. See `docs/TRACKS.md`.
+the portal) and the CTF itself are out of scope: don't probe them. Every key and password
+here is a fake made for this event; never try anything you find, here or anywhere else,
+against any system. See `docs/TRACKS.md`.

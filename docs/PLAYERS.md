@@ -32,6 +32,7 @@ Your challenge files are in `~/ctf/<challenge>/`. Your home is `$HOME`, your scr
 | `ctf score` | your score and rank |
 | `ctf scoreboard` | everyone's scores, if this event has a public scoreboard |
 | `ctf join` | register yourself, if this event allows it (otherwise staff do it) |
+| `ctf rules` | the rules below, on the cluster (works before you register) |
 
 The scoreboard is also on the web at `https://portal/ctf/`.
 
@@ -43,7 +44,8 @@ A flag looks like `pihpc{first-job-1a2b3c4d5e}`. Challenges come in two kinds:
   environment variable...). Submit it with `ctf submit`.
 - **verified**: nothing to find. Do what the challenge asks, then run `ctf check <id>` (with any
   arguments the description mentions, such as a job id). If you solved it you are scored at once
-  and shown the flag as a souvenir.
+  and shown your flag, for your records only: a verified flag is never submitted, so
+  `ctf submit` refuses it.
 
 Every player's flags are different. A flag copied from someone else is simply wrong for you, and
 staff can tell. Some challenges unlock only after others (`ctf list` shows them as locked).
@@ -51,6 +53,8 @@ staff can tell. Some challenges unlock only after others (`ctf list` shows them 
 `ctf submit` and `ctf check` are rate limited; if you are told to slow down, wait a minute.
 
 ## Rules
+
+(`ctf rules` prints these on any login node.)
 
 1. **Stay in your lane.** Act only as your own user, on your own files and jobs. Some
    challenges involve other (fictional) accounts on purpose; the description says so.
