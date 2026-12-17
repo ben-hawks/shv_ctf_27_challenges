@@ -35,9 +35,10 @@ the rules.
 
 ## What's here
 
-- `challenges/<track>/<slug>/`: each challenge's description (`README.md`), metadata
+- `challenges/<track>/<NN>-<slug>/`: each challenge's description (`README.md`), metadata
   (`challenge.yml`) and starter files (`files/`). This is exactly what players get on the
-  cluster.
+  cluster. `NN` is the suggested order within the track; the challenge's id leaves it out
+  (`challenges/basics/01-welcome` is `basics/welcome`).
 - `docs/PLAYERS.md`: how to play.
 - `docs/TRACKS.md`: the tracks and their challenges.
 

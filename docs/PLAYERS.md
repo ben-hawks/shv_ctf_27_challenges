@@ -23,7 +23,7 @@ Your challenge files are in `~/ctf/<challenge>/`. Your home is `$HOME`, your scr
 
 | Command | What it does |
 |---|---|
-| `ctf list` | all challenges, points, difficulty, and what you have solved or is still locked |
+| `ctf list` | all challenges in suggested order (the `#` column), with points, difficulty, and what you have solved or is still locked |
 | `ctf show <id>` | the challenge description (you can use just the last part of the id, e.g. `first-job`) |
 | `ctf hint <id>` | list the hints; `ctf hint <id> 2` reveals hint 2. Some hints cost points; you are asked first |
 | `ctf submit '<flag>'` | submit a flag (quote it: flags contain braces) |
