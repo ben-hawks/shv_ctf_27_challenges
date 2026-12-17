@@ -1,0 +1,13 @@
+id: basics/lay-of-the-land
+title: "Lay of the land"
+track: basics
+difficulty: 1
+points: 100
+tags: [sinfo, scontrol, sacctmgr, pihpc-projects, showquota]
+estimated_minutes: 10
+flag:
+  type: verified
+hints: 3
+requires: []
+setup_root_reason: null
+resources: {max_nodes: 0, max_minutes: 0, disk_mb: 0}

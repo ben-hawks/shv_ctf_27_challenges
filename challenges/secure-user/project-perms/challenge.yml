@@ -1,0 +1,13 @@
+id: secure-user/project-perms
+title: "Sharing with your project"
+track: secure-user
+difficulty: 3
+points: 200
+tags: [permissions, cfs, setgid, umask, fix-it]
+estimated_minutes: 20
+flag:
+  type: verified
+hints: 2
+requires: []
+setup_root_reason: null
+resources: {max_nodes: 0, max_minutes: 0, disk_mb: 1}

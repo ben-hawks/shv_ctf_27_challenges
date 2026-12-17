@@ -1,0 +1,8 @@
+#!/bin/bash
+# summarise: pass input through and append a one-line summary (my tool, v1.2)
+n=0
+while IFS= read -r line; do
+    printf '%s\n' "$line"
+    n=$((n + 1))
+done
+echo "summary: lines=$n style=${SUMMARISE_STYLE:-long} tool=summarise-1.2"

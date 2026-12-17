@@ -1,0 +1,13 @@
+id: userside/never-starts
+title: "Waiting for Godot"
+track: userside
+difficulty: 2
+points: 200
+tags: [dependencies, pending, squeue, qos]
+estimated_minutes: 20
+flag:
+  type: verified
+hints: 3
+requires: []
+setup_root_reason: null
+resources: {max_nodes: 1, max_minutes: 2, disk_mb: 1}

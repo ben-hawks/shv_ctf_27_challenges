@@ -1,0 +1,13 @@
+id: userside/chatty-bashrc
+title: "Is your shell clean?"
+track: userside
+difficulty: 2
+points: 200
+tags: [dotfiles, bashrc, scp, ssh]
+estimated_minutes: 15
+flag:
+  type: verified
+hints: 3
+requires: []
+setup_root_reason: null
+resources: {max_nodes: 0, max_minutes: 0, disk_mb: 1}

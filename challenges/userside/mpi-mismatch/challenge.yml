@@ -1,0 +1,13 @@
+id: userside/mpi-mismatch
+title: "Slurm has no PMI support?"
+track: userside
+difficulty: 4
+points: 400
+tags: [mpi, modules, lmod, srun, openmpi, mpich]
+estimated_minutes: 30
+flag:
+  type: verified
+hints: 3
+requires: []
+setup_root_reason: null
+resources: {max_nodes: 1, max_minutes: 2, disk_mb: 1}

@@ -1,0 +1,13 @@
+id: userside/oversubscribed
+title: "Sixteen threads on four cores"
+track: userside
+difficulty: 4
+points: 400
+tags: [openmp, srun, cpus-per-task, affinity, job-layout]
+estimated_minutes: 30
+flag:
+  type: verified
+hints: 3
+requires: []
+setup_root_reason: null
+resources: {max_nodes: 1, max_minutes: 2, disk_mb: 1}

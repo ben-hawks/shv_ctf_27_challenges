@@ -1,0 +1,13 @@
+id: basics/first-things-first
+title: "First things first"
+track: basics
+difficulty: 3
+points: 200
+tags: [dependency, afterok, pipeline, sbatch-parsable]
+estimated_minutes: 15
+flag:
+  type: verified
+hints: 3
+requires: []
+setup_root_reason: null
+resources: {max_nodes: 1, max_minutes: 2, disk_mb: 1}

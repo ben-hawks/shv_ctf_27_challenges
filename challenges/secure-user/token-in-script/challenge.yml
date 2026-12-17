@@ -1,0 +1,13 @@
+id: secure-user/token-in-script
+title: "Token in the script"
+track: secure-user
+difficulty: 3
+points: 200
+tags: [slurm, secrets, job-scripts, fix-it]
+estimated_minutes: 25
+flag:
+  type: verified
+hints: 2
+requires: []
+setup_root_reason: null
+resources: {max_nodes: 1, max_minutes: 1, disk_mb: 1}

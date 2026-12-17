@@ -1,0 +1,13 @@
+id: userside/cfs-umask
+title: "Share and share alike"
+track: userside
+difficulty: 4
+points: 400
+tags: [permissions, umask, groups, cfs, setgid]
+estimated_minutes: 25
+flag:
+  type: verified
+hints: 3
+requires: []
+setup_root_reason: null
+resources: {max_nodes: 0, max_minutes: 0, disk_mb: 1}

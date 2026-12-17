@@ -1,0 +1,13 @@
+id: userside/last-words
+title: "Last words"
+track: userside
+difficulty: 5
+points: 500
+tags: [signals, checkpointing, time-limits, bash, trap]
+estimated_minutes: 40
+flag:
+  type: verified
+hints: 3
+requires: []
+setup_root_reason: null
+resources: {max_nodes: 1, max_minutes: 3, disk_mb: 1}

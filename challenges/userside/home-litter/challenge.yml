@@ -1,0 +1,13 @@
+id: userside/home-litter
+title: "Ten thousand small files"
+track: userside
+difficulty: 3
+points: 300
+tags: [filesystems, scratch, home, quota, inodes]
+estimated_minutes: 25
+flag:
+  type: verified
+hints: 3
+requires: []
+setup_root_reason: null
+resources: {max_nodes: 1, max_minutes: 2, disk_mb: 2}

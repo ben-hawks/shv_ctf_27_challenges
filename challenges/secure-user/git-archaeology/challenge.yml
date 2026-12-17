@@ -1,0 +1,14 @@
+id: secure-user/git-archaeology
+title: "Git archaeology"
+track: secure-user
+difficulty: 4
+points: 300
+tags: [git, history, find-it]
+estimated_minutes: 20
+flag:
+  type: verified
+hints: 3
+requires: []
+setup_root_reason: null
+resources: {max_nodes: 0, max_minutes: 0, disk_mb: 1}
+# NPC content comes from the event-level hook challenges/secure-user/_event (private repo)

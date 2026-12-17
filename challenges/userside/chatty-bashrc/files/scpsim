@@ -1,0 +1,13 @@
+#!/bin/bash
+# scpsim: a pretend scp. The remote side answers with a fixed protocol header;
+# anything else on the wire confuses the client.
+here=$(cd "$(dirname "$0")" && pwd)
+got=$("$here/sshsim" 'printf "C0644 6 result.dat\n"' 2>/dev/null)
+if [ "$got" = "C0644 6 result.dat" ]; then
+    echo "result.dat                       100%    6     1.2KB/s   00:00"
+else
+    first=$(printf '%s\n' "$got" | head -n 1)
+    echo "protocol error: unexpected <newline>" >&2
+    echo "(the remote side said: \"$first\")" >&2
+    exit 1
+fi

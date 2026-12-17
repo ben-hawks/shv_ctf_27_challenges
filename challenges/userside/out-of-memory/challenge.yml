@@ -1,0 +1,13 @@
+id: userside/out-of-memory
+title: "Killed"
+track: userside
+difficulty: 3
+points: 300
+tags: [memory, oom, sacct, shared-qos]
+estimated_minutes: 20
+flag:
+  type: verified
+hints: 3
+requires: []
+setup_root_reason: null
+resources: {max_nodes: 1, max_minutes: 2, disk_mb: 1}

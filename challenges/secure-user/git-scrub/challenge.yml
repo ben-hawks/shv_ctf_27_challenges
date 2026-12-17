@@ -1,0 +1,13 @@
+id: secure-user/git-scrub
+title: "Scrub the history"
+track: secure-user
+difficulty: 5
+points: 400
+tags: [git, history, secrets, fix-it]
+estimated_minutes: 30
+flag:
+  type: verified
+hints: 3
+requires: []
+setup_root_reason: null
+resources: {max_nodes: 0, max_minutes: 0, disk_mb: 1}

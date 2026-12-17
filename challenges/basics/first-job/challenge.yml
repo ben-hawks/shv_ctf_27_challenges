@@ -1,0 +1,13 @@
+id: basics/first-job
+title: "Hello, Slurm"
+track: basics
+difficulty: 1
+points: 100
+tags: [sbatch, batch-script, output, constraint]
+estimated_minutes: 10
+flag:
+  type: verified
+hints: 3
+requires: []
+setup_root_reason: null
+resources: {max_nodes: 1, max_minutes: 1, disk_mb: 1}

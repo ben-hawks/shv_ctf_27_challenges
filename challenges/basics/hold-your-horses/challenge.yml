@@ -1,0 +1,13 @@
+id: basics/hold-your-horses
+title: "Hold your horses"
+track: basics
+difficulty: 2
+points: 150
+tags: [scancel, scontrol, hold, release, squeue]
+estimated_minutes: 10
+flag:
+  type: verified
+hints: 3
+requires: []
+setup_root_reason: null
+resources: {max_nodes: 1, max_minutes: 2, disk_mb: 0}

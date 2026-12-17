@@ -1,0 +1,13 @@
+id: basics/version-matters
+title: "Version matters"
+track: basics
+difficulty: 2
+points: 150
+tags: [modules, lmod, module-use, environment]
+estimated_minutes: 15
+flag:
+  type: verified
+hints: 3
+requires: []
+setup_root_reason: null
+resources: {max_nodes: 1, max_minutes: 1, disk_mb: 1}

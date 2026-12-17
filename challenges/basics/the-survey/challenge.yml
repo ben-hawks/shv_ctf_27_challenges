@@ -1,0 +1,13 @@
+id: basics/the-survey
+title: "The Tiny Titan survey"
+track: basics
+difficulty: 4
+points: 300
+tags: [capstone, job-array, dependency, mpi, srun, multi-node]
+estimated_minutes: 25
+flag:
+  type: verified
+hints: 3
+requires: [basics/many-hands, basics/first-things-first]
+setup_root_reason: null
+resources: {max_nodes: 2, max_minutes: 2, disk_mb: 1}

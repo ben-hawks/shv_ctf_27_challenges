@@ -1,0 +1,13 @@
+id: basics/post-mortem
+title: "Post-mortem"
+track: basics
+difficulty: 2
+points: 150
+tags: [sacct, exit-codes, job-steps, srun]
+estimated_minutes: 10
+flag:
+  type: verified
+hints: 3
+requires: []
+setup_root_reason: null
+resources: {max_nodes: 1, max_minutes: 1, disk_mb: 1}

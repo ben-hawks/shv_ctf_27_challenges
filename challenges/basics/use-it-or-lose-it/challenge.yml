@@ -1,0 +1,13 @@
+id: basics/use-it-or-lose-it
+title: "Use it or lose it"
+track: basics
+difficulty: 2
+points: 150
+tags: [scratch, purge, filesystems, ls, stat, find]
+estimated_minutes: 15
+flag:
+  type: verified
+hints: 3
+requires: []
+setup_root_reason: null
+resources: {max_nodes: 0, max_minutes: 0, disk_mb: 1}

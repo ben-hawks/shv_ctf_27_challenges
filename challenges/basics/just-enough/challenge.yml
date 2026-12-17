@@ -1,0 +1,13 @@
+id: basics/just-enough
+title: "Just enough"
+track: basics
+difficulty: 3
+points: 200
+tags: [sbatch, resources, ntasks, cpus-per-task, mem, time, shared-qos]
+estimated_minutes: 15
+flag:
+  type: verified
+hints: 3
+requires: []
+setup_root_reason: null
+resources: {max_nodes: 1, max_minutes: 1, disk_mb: 1}

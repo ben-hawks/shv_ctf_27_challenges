@@ -1,0 +1,13 @@
+id: userside/ignored-directives
+title: "Directions not followed"
+track: userside
+difficulty: 2
+points: 200
+tags: [sbatch, directives, line-endings, srun]
+estimated_minutes: 20
+flag:
+  type: verified
+hints: 3
+requires: []
+setup_root_reason: null
+resources: {max_nodes: 1, max_minutes: 2, disk_mb: 1}

@@ -1,0 +1,19 @@
+#!/bin/bash
+# sshsim: run a command the way sshd runs it for scp/rsync/"ssh host cmd",
+# with ~/ctf/chatty-bashrc/home as $HOME.
+#
+# When sshd runs a command, bash is NOT interactive, but Debian's bash still reads
+# ~/.bashrc because it notices it was started by sshd. We reproduce that with BASH_ENV,
+# which a non-interactive bash reads at startup in the same way.
+#
+#   ./sshsim 'cmd ...'   non-interactive, like scp/rsync/ssh host cmd
+#   ./sshsim             interactive shell, like a normal login
+here=$(cd "$(dirname "$0")" && pwd)
+sandbox=$here/home
+base=(env -i HOME="$sandbox" USER="$USER" LOGNAME="$USER" TERM="${TERM:-dumb}"
+      PATH=/usr/local/bin:/usr/bin:/bin SSH_CONNECTION="10.20.0.99 50000 10.20.0.2 22")
+if [ $# -eq 0 ]; then
+    exec "${base[@]}" bash -i
+else
+    exec "${base[@]}" BASH_ENV="$sandbox/.bashrc" bash -c "$*"
+fi

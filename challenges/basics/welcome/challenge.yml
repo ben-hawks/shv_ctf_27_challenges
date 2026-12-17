@@ -1,0 +1,13 @@
+id: basics/welcome
+title: "Welcome aboard"
+track: basics
+difficulty: 1
+points: 50
+tags: [ctf, scratch, files, ls]
+estimated_minutes: 5
+flag:
+  type: planted
+hints: 2
+requires: []
+setup_root_reason: null
+resources: {max_nodes: 0, max_minutes: 0, disk_mb: 1}

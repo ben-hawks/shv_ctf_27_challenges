@@ -1,0 +1,13 @@
+id: basics/hands-on
+title: "Hands on the node"
+track: basics
+difficulty: 2
+points: 150
+tags: [salloc, srun, interactive, qos]
+estimated_minutes: 10
+flag:
+  type: verified
+hints: 2
+requires: []
+setup_root_reason: null
+resources: {max_nodes: 1, max_minutes: 5, disk_mb: 0}

@@ -1,0 +1,13 @@
+id: secure-user/key-hygiene
+title: "Key hygiene"
+track: secure-user
+difficulty: 2
+points: 100
+tags: [ssh, keys, permissions, fix-it]
+estimated_minutes: 10
+flag:
+  type: verified
+hints: 2
+requires: []
+setup_root_reason: null
+resources: {max_nodes: 0, max_minutes: 0, disk_mb: 1}

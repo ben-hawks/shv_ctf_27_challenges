@@ -1,0 +1,13 @@
+id: userside/export-none
+title: "Nothing survives srun"
+track: userside
+difficulty: 4
+points: 400
+tags: [environment, export, srun, sbatch, modules]
+estimated_minutes: 30
+flag:
+  type: verified
+hints: 3
+requires: []
+setup_root_reason: null
+resources: {max_nodes: 1, max_minutes: 2, disk_mb: 1}

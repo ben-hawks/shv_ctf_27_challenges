@@ -1,0 +1,14 @@
+id: secure-user/notebook-leak
+title: "Notebook leak"
+track: secure-user
+difficulty: 3
+points: 200
+tags: [jupyter, sharing, scratch, find-it]
+estimated_minutes: 15
+flag:
+  type: verified
+hints: 2
+requires: []
+setup_root_reason: null
+resources: {max_nodes: 0, max_minutes: 0, disk_mb: 1}
+# NPC content comes from the event-level hook challenges/secure-user/_event (private repo)
